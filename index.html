@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/f.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FakeInterest | Fotografías</title>
+    <meta name="description" content="Fotografías de libre uso">
+    <meta name="keywords" content="fotografías, libres, librería">
+    <meta name="author" content="Antonio Montiel">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  </head>
+  <body>
+    <header>
+      <h1>FakeInterest</h1>
+      <div>
+        <input type="text" name="search-photo" id="search-photo" placeholder="Luke Skywalker...">
+        <button id="search-btn">Buscar</button>
+      </div>
+    </header>
+    <nav id="subnav">
+      <h2>Filtrar</h2>
+      <button id="toggle-filters">Filtrar ⚙️</button>
+      <ul>
+        <li>
+          <select name="color-select" id="color-select">
+            <option value="">Selecciona un color...</option>
+            <option value="black_and_white">Negro & Blanco</option>
+            <option value="black">Negro</option>
+            <option value="white">Blanco</option>
+            <option value="yellow">Amarillo</option>
+            <option value="orange">Naranja</option>
+            <option value="red">Rojo</option>
+            <option value="magenta">Magenta</option>
+            <option value="green">Verde</option>
+            <option value="teal">Cerceta</option>
+            <option value="blue">Azul</option>
+          </select>
+        </li>
+        <li>
+          <select name="orientation" id="orientation">
+            <option value="">Orientación...</option>
+            <option value="landscape">Apaisado</option>
+            <option value="portrait">Retrato</option>
+            <option value="squarish">Cuadrado</option>
+          </select>
+        </li>
+        <li>
+          <select name="perPage" id="perPage">
+            <option value="20">Mostrar 20 resultados</option>
+            <option value="10">Mostrar 10 resultados</option>
+            <option value="30">Mostrar 30 resultados</option>
+          </select>
+        </li>
+        <li></li>
+      </ul>
+    </nav>
+    <main>
+      <ul id="photo-container"></ul>
+    </main>
+    <footer>
+      <button id="btn-prev"><</button>
+      <button id="btn-next">></button>
+    </footer>
+    <div class="footer-info">
+      <p>Imágenes proporcionadas por <a href="https://unsplash.com" target="_blank">Unsplash API</a></p>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
